@@ -1,5 +1,13 @@
 # Release notes
 
+## 0.2.0rc1 · Unreleased / 배포 후보
+
+- Add seven synthetic cases (004–010): availability, survivor selection, multiple testing, imbalance, subgroup loss, tuning costs and practical importance.
+- Run ten examples by default. Single-file invocation and 001–003 inputs remain supported. Text layout has changed; use `--format json` for integration or `--format markdown` for reading. Keep both Python modules next to `check.py`.
+- Open `demo.html` locally for the interactive energy example. Expanded bilingual contribution guides, tests and optional AI routing.
+
+기존 001~003 입력은 유지합니다. 전체 실행은 10개로 늘고 텍스트 배치가 바뀌었습니다. 기존 정식판 ZIP은 변경하지 않습니다.
+
 ## 0.1.0 · 2026-12-29
 
 First release of EcoAI Research Checks. Run `uv run check.py` in the extracted folder.
