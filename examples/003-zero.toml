@@ -1,0 +1,5 @@
+# RunSieve capstone15 counts. Assumptions below are hypothetical, not verified.
+case = "zero"
+events = 0
+trials = 26
+fixed_n_independent_common_rate = true

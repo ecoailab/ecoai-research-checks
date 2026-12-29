@@ -1,0 +1,6 @@
+# Synthetic: compare periods with identical metering boundaries.
+case = "energy"
+before_kwh = 10000
+after_kwh = 9000
+before_good_units = 1000
+after_good_units = 850

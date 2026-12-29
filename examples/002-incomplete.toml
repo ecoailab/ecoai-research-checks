@@ -1,0 +1,5 @@
+# RunSieve capstone15 excerpt. Scores in [0,1]; higher is better.
+case = "incomplete"
+completed = ["0.871"]
+missing = 2
+reference = "0.301"
