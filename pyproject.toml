@@ -1,17 +1,17 @@
 [project]
 name = "ecoai-research-checks"
-version = "0.1.0"
-description = "Three reproducible checks for claims that exceed the evidence"
+version = "0.2.0rc1"
+description = "Ten reproducible checks for claims that exceed the evidence"
 requires-python = ">=3.13"
-dependencies = ["pydantic==2.12.5", "typer==0.24.1"]
+dependencies = ["pydantic==2.12.5", "typer==0.24.1", "click==8.3.2"]
 
 [dependency-groups]
-dev = ["pytest>=8", "ruff>=0.8", "basedpyright>=1.21"]
+dev = ["pytest==9.0.2", "ruff==0.15.10", "basedpyright==1.38.4"]
 
 [tool.basedpyright]
 typeCheckingMode = "all"
 pythonVersion = "3.13"
-include = ["check.py", "tests"]
+include = ["check.py", "check_inputs.py", "check_evidence.py", "tests"]
 
 [tool.ruff]
 target-version = "py313"

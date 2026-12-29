@@ -1,0 +1,6 @@
+# Synthetic. Always predict negative.
+case = "classification"
+tp = 0
+fn = 10
+tn = 990
+fp = 0

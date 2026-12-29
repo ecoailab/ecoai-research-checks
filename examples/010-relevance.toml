@@ -1,0 +1,6 @@
+# Synthetic. Gain in basis points (100 bp = one percentage point).
+case = "relevance"
+lower_bp = 2
+upper_bp = 8
+minimum_bp = 20
+valid_95_interval = true

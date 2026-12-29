@@ -1,0 +1,8 @@
+# Synthetic. Tuning excludes final training, counted in environment steps.
+case = "budget"
+train_a = 100000
+tune_a = 300000
+train_b = 100000
+tune_b = 0
+score_a = "0.84"
+score_b = "0.81"

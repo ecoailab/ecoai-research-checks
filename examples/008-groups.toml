@@ -1,0 +1,9 @@
+# Synthetic. Same people and group membership before and after.
+case = "groups"
+fixed_composition = true
+size_a = 90
+size_b = 10
+before_a = "0.7"
+after_a = "0.8"
+before_b = "0.9"
+after_b = "0.6"

@@ -1,0 +1,5 @@
+# Synthetic. The smallest raw p-value from a fixed family of valid tests.
+case = "selection"
+min_p = "0.012"
+comparisons = 10
+valid_fixed_family = true

@@ -1,0 +1,6 @@
+# Synthetic. Minutes after (+) or before (-) issuing the forecast.
+case = "timing"
+feature_minutes = -60
+fit_cutoff_minutes = -30
+training_label_minutes = 15
+available_at_cutoff_allowed = true

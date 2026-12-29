@@ -1,0 +1,6 @@
+# Synthetic. Ten retained sites; ten other eligible outcomes are unknown.
+case = "survivors"
+successes = 9
+failures = 1
+excluded = 10
+reference = "0.6"
